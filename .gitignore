@@ -1,0 +1,14 @@
+# Local verification and extraction artifacts
+research/
+.codex_deps/
+assets/source-site/
+assets/source-site-manifest.json
+
+# Local tunnel/runtime binaries and logs
+tools/cloudflared.exe
+*.log
+*.err.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
